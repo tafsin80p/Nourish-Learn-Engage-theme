@@ -1,0 +1,17 @@
+{
+  "name": "nourish-learn-engage-wordpress",
+  "version": "1.0.0",
+  "description": "WordPress theme build configuration",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/index.css -o ./assets/css/style.css --minify",
+    "watch:css": "tailwindcss -i ./src/index.css -o ./assets/css/style.css --watch",
+    "build": "npm run build:css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "tailwindcss-animate": "^1.0.7",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6"
+  }
+}
+
